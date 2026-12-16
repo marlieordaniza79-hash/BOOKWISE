@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKWISE | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">BOOK<span>WISE</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="borrowing.html">Borrowing</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <p class="section-label">GET IN TOUCH</p>
+                <h1>Contact BOOKWISE</h1>
+                <p>Have questions or need assistance? We would be happy to hear from you.</p>
+            </div>
+        </section>
+
+        <section class="contact-intro section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-label">WE ARE HERE TO HELP</p>
+                    <h2>Let's Start a Conversation</h2>
+                    <p>
+                        Send us your questions, suggestions, or concerns about
+                        books and library information.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-padding">
+            <div class="container contact-grid">
+
+                <div class="contact-information">
+                    <h2>Contact Information</h2>
+
+                    <p>
+                        Reach out to BOOKWISE through the contact details
+                        provided below.
+                    </p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Sta. Cruz, Davao del Sur, Philippines</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:julianecabato@gmail.com">
+                                    julianecabato@gmail.com
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>
+                                <a href="tel:09630554841">
+                                    09630554841
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h3>Operating Hours</h3>
+                            <p>Monday – Saturday: 8:00 AM – 5:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=900"
+                            alt="Library reading and study area"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="Book Inquiry">Book Inquiry</option>
+                                <option value="Borrowing Information">Borrowing Information</option>
+                                <option value="Library Services">Library Services</option>
+                                <option value="Technical Support">Technical Support</option>
+                                <option value="Suggestion">Suggestion</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="primary-button">
+                            Send Message
+                        </button>
+
+                        <p id="formMessage" role="status" aria-live="polite"></p>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact-faq section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">QUICK HELP</p>
+                    <h2>Common Questions</h2>
+                </div>
+
+                <div class="faq-list">
+
+                    <article class="faq-item">
+                        <h3>How can I find a book?</h3>
+                        <p>Visit our Books page to explore the sample catalog and browse categories.</p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3>Where can I learn about borrowing?</h3>
+                        <p>Visit the Borrowing page to read the sample borrowing procedures and guidelines.</p>
+                    </article>
+
+                    <article class="faq-item">
+                        <h3>How can I ask BOOKWISE questions?</h3>
+                        <p>Use the BOOKBOT assistant for library-related questions.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="footer-logo">BOOKWISE</a>
+                <p>Your Smart Library Companion.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="borrowing.html">Borrowing</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">&copy; 2026 BOOKWISE. All Rights Reserved.</p>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+    <script>
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/4baf340a-acb3-45e3-9761-3b9cf0585898/config")
+            .then((res) => res.json())
+            .then(({ webchat }) =>
+                VdkEdgeWebchat.mount({
+                    ...webchat,
+                    mode: "bubble",
+                    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+                    botId: "4baf340a-acb3-45e3-9761-3b9cf0585898"
+                })
+            )
+            .catch((error) => console.error("BOOKBOT failed to load:", error));
+    </script>
+
+</body>
+</html>

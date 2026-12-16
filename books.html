@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKWISE | Book Catalog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">BOOK<span>WISE</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="books.html" class="active">Books</a>
+                <a href="borrowing.html">Borrowing</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <p class="section-label">EXPLORE OUR COLLECTION</p>
+                <h1>Discover Your Next Favorite Book</h1>
+                <p>Explore books from different subjects, interests, and categories.</p>
+            </div>
+        </section>
+
+        <section class="book-catalog section-padding">
+            <div class="container">
+
+                <div class="catalog-heading">
+                    <p class="section-label">BOOK COLLECTION</p>
+                    <h2>Browse Our Books</h2>
+                    <p>Discover different learning resources in our sample collection.</p>
+                </div>
+
+                <div class="book-search">
+                    <input
+                        type="search"
+                        id="bookSearch"
+                        placeholder="Search by book title or author..."
+                        aria-label="Search books"
+                    >
+
+                    <select id="categoryFilter" aria-label="Filter by category">
+                        <option value="all">All Categories</option>
+                        <option value="technology">Technology</option>
+                        <option value="science">Science</option>
+                        <option value="literature">Literature</option>
+                        <option value="education">Education</option>
+                        <option value="history">History</option>
+                    </select>
+                </div>
+
+                <p id="bookCount">Showing 6 sample books</p>
+
+                <div class="book-grid" id="bookGrid">
+
+                    <article class="book-card" data-category="technology">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Technology electronics">
+                        <div class="book-info">
+                            <span class="book-category">Technology</span>
+                            <h3>Introduction to Computer Science</h3>
+                            <p>Sample Author</p>
+                            <p class="book-description">An introduction to computers and technology.</p>
+                            <button class="details-button" type="button">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="science">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600" alt="Science laboratory">
+                        <div class="book-info">
+                            <span class="book-category">Science</span>
+                            <h3>Exploring the World of Science</h3>
+                            <p>Sample Author</p>
+                            <p class="book-description">Discover scientific knowledge and discoveries.</p>
+                            <button class="details-button" type="button">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="literature">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600" alt="Literature books">
+                        <div class="book-info">
+                            <span class="book-category">Literature</span>
+                            <h3>Classic Literature Collection</h3>
+                            <p>Sample Author</p>
+                            <p class="book-description">Explore classic stories and literary works.</p>
+                            <button class="details-button" type="button">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="education">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" alt="Educational materials">
+                        <div class="book-info">
+                            <span class="book-category">Education</span>
+                            <h3>Learning and Study Skills</h3>
+                            <p>Sample Author</p>
+                            <p class="book-description">Helpful study resources for students and learners.</p>
+                            <button class="details-button" type="button">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="history">
+                        <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=600" alt="History books">
+                        <div class="book-info">
+                            <span class="book-category">History</span>
+                            <h3>Understanding World History</h3>
+                            <p>Sample Author</p>
+                            <p class="book-description">Learn about historical events and civilizations.</p>
+                            <button class="details-button" type="button">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="book-card" data-category="technology">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Computer programming">
+                        <div class="book-info">
+                            <span class="book-category">Technology</span>
+                            <h3>Web Development Fundamentals</h3>
+                            <p>Sample Author</p>
+                            <p class="book-description">Learn about websites and programming basics.</p>
+                            <button class="details-button" type="button">View Details</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p id="noBooksMessage" hidden>No books found. Try another search or category.</p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="footer-logo">BOOKWISE</a>
+                <p>Your Smart Library Companion.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="borrowing.html">Borrowing</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">&copy; 2026 BOOKWISE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+    <script>
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/4baf340a-acb3-45e3-9761-3b9cf0585898/config")
+            .then((res) => res.json())
+            .then(({ webchat }) =>
+                VdkEdgeWebchat.mount({
+                    ...webchat,
+                    mode: "bubble",
+                    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+                    botId: "4baf340a-acb3-45e3-9761-3b9cf0585898"
+                })
+            )
+            .catch((error) => console.error("BOOKBOT failed to load:", error));
+    </script>
+
+</body>
+</html>
